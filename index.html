@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Outer Bass · Coming July 4</title>
-<meta name="claude:search" content="A teaser landing page that says coming July 4. Grey and black spray-painted graffiti lettering with neon pink, green and cyan glow on a black wall. Like a street tag or a launch countdown poster.">
+<meta name="claude:search" content="A teaser landing page that says coming July 4. Grey and black sharp, angular graffiti tag lettering with neon pink, green and cyan glow on a black wall. Like a street tag or a launch countdown poster.">
 <meta name="description" content="Coming July 4.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rubik+Spray+Paint&family=Permanent+Marker&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sedgwick+Ave+Display&display=swap" rel="stylesheet">
 <style>
   :root { --neon-pink:#ff2bd6; --neon-green:#39ff14; --neon-cyan:#00f0ff; }
   * { box-sizing:border-box; margin:0; padding:0; }
@@ -26,25 +26,27 @@
     content:""; position:fixed; inset:0; pointer-events:none; opacity:.18;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
   }
-  .wall { position:relative; text-align:center; transform:rotate(-4deg); padding:2rem; }
+  .wall { position:relative; text-align:center; transform:rotate(-7deg) skewX(-14deg); padding:2rem; }
   .coming {
-    font-family:'Permanent Marker', cursive;
+    font-family:'Sedgwick Ave Display', cursive;
     font-size:clamp(2rem, 9vw, 6rem);
     color:#3a3a3a;
-    -webkit-text-stroke:2px #111;
+    -webkit-text-stroke:1px #000;
     text-shadow:
       0 0 2px var(--neon-cyan),
       0 0 12px var(--neon-cyan),
       0 0 28px rgba(0,240,255,.6);
     letter-spacing:.04em;
-    display:inline-block; transform:rotate(2deg) translateX(-6%);
+    display:inline-block; transform:translateX(-18%);
   }
   .date {
     display:block;
-    font-family:'Rubik Spray Paint', 'Permanent Marker', cursive;
-    font-size:clamp(4.5rem, 22vw, 15rem);
-    line-height:.9;
-    color:#9a9a9a;
+    font-family:'Sedgwick Ave Display', cursive;
+    font-size:clamp(5rem, 26vw, 17rem);
+    line-height:.85;
+    letter-spacing:-.02em;
+    color:#8c8c8c;
+    -webkit-text-stroke:2px #0a0a0a;
     text-shadow:
       0 0 1px #fff,
       0 0 10px var(--neon-pink),
@@ -63,7 +65,7 @@
       4px 4px 0 #111;
   }
   /* paint drips */
-  .drip { position:absolute; width:6px; border-radius:0 0 6px 6px; background:#777; opacity:.85; }
+  .drip { position:absolute; width:6px; border-radius:0 0 2px 2px; background:#777; opacity:.85; }
   .drip.d1 { left:26%; top:78%; height:70px; box-shadow:0 0 8px var(--neon-pink); }
   .drip.d2 { left:58%; top:80%; height:110px; width:5px; background:#555; box-shadow:0 0 8px var(--neon-green); }
   .drip.d3 { left:72%; top:76%; height:45px; width:4px; box-shadow:0 0 8px var(--neon-pink); }
